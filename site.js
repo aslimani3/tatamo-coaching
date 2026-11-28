@@ -19,6 +19,11 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
+// Remove the demo notice from the footer on every page.
+document.querySelectorAll('.footer-legal span').forEach((span) => {
+  if (span.textContent.trim() === 'Maquette de démonstration') span.remove();
+});
+
 const dynamics = document.querySelectorAll('.dyn-item');
 
 function openDynamic(target) {
