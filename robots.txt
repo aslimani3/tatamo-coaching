@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://tatamocoaching.com/sitemap.xml
